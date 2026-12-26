@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jordandalemans1-png.github.io/napschat/sitemap.xml
