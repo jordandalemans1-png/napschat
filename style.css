@@ -498,3 +498,15 @@ html:not(.js) .track i{transform:none}
 .who-left h2{padding-block:.1em}
 
 @media(min-width:900px){.who-left h2{line-height:1.38}}
+
+/* v2.1: alle doelgroepen tegelijk (feedback Mariet) */
+.who-head{max-width:760px;margin-bottom:clamp(32px,4vw,56px)}
+.who-head .lead{margin-top:1.2rem;font-size:1.15rem}
+.who-cards{display:grid;gap:clamp(18px,2.4vw,28px)}
+@media(min-width:760px){.who-cards{grid-template-columns:1fr 1fr}}
+.who-card{background:var(--paper);border-radius:22px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column}
+.who-card h3{font:600 clamp(1.5rem,2.2vw,1.9rem)/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 .8rem;color:var(--clay-d)}
+.who-card .situations li{padding:12px 0 12px 40px;font-size:1.04rem}
+.who-card .situations li::before{top:19px}
+.who-card .who-answer{font:500 1.18rem/1.4 var(--serif);margin:1.2rem 0 .8rem;text-wrap:pretty}
+.who-card .who-link{margin-top:auto}
