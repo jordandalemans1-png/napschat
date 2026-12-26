@@ -514,3 +514,6 @@ html:not(.js) .track i{transform:none}
 /* v2.2: vier video's */
 @media(min-width:900px){.vids{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1180px){.vids{grid-template-columns:repeat(4,1fr)}}
+
+/* ruimte voor omcirkeling "dit?" */
+@media(min-width:900px){.who-head .pen-word.has-ring{margin-left:.14em}}
