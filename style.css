@@ -517,3 +517,6 @@ html:not(.js) .track i{transform:none}
 
 /* ruimte voor omcirkeling "dit?" */
 @media(min-width:900px){.who-head .pen-word.has-ring{margin-left:.14em}}
+
+/* portret kleiner, zodat Mariet aan tafel helemaal zichtbaar blijft (feedback Mariet) */
+.hero .c-bubble{width:41%;left:-1%}
