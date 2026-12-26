@@ -144,7 +144,7 @@ a.inline{color:var(--clay-d);font-weight:600;text-underline-offset:3px}
 .hero-grid{display:grid;gap:clamp(32px,5vw,72px);align-items:center}
 @media(min-width:900px){.hero-grid{grid-template-columns:.95fr 1.05fr;align-items:start}.hero-copy{padding-top:clamp(8px,2vw,28px)}}
 .hero-copy .lg--hero{margin-bottom:clamp(20px,3vw,36px)}
-.hero h1{margin-bottom:.45em}
+.hero h1{margin-bottom:.45em;font-size:clamp(2.6rem,4.3vw,3.9rem);line-height:1.04}
 .hero .where{font-weight:600;color:var(--clay-d);margin-bottom:1.1rem;font-size:1.02rem}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:2rem}
 .collage{position:relative;aspect-ratio:1/1.04;max-width:700px;margin-inline:auto;width:100%}
