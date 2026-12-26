@@ -510,3 +510,7 @@ html:not(.js) .track i{transform:none}
 .who-card .situations li::before{top:19px}
 .who-card .who-answer{font:500 1.18rem/1.4 var(--serif);margin:1.2rem 0 .8rem;text-wrap:pretty}
 .who-card .who-link{margin-top:auto}
+
+/* v2.2: vier video's */
+@media(min-width:900px){.vids{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1180px){.vids{grid-template-columns:repeat(4,1fr)}}
